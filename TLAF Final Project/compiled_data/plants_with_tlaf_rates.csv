@@ -1,0 +1,398 @@
+osm_id,plant_name,fuel_source,operator,capacity_mw,country,county,station_clean,kV,TLAF
+15019551,Reenascreena Wind Farm,wind,,4 MW,Ireland,Cork,,,
+9196204,Ballybane Wind Farm,wind,Greencoat Renewables,48.3 MW,Ireland,Cork,BALLYBANE WIND FARM PHASE 2,110.0,0.9706666666666667
+14168884,Coomatallin Wind Farm,wind,SSE Renewables,6 MW,Ireland,Cork,,,
+16089317,Currabwee Wind Farm,wind,Galeforce Energy Ltd.,4.62 MW,Ireland,Cork,,,
+14350663,Killaveenoge Wind Farm,wind,SSE Renewables,25 MW,Ireland,Cork,KILAVEENOGE 1 WF,110.0,0.9706666666666667
+15003990,Kilvinane Wind Farm,wind,,4.85 MW,Ireland,Cork,,,
+15004133,Milane Hill Wind Farm,wind,,5.94 MW,Ireland,Cork,,,
+14179579,Garranereagh Wind Farm,wind,Greencoat Renewables,9.2 MW,Ireland,Cork,,,
+15084887,Dunderrow Solar Farm,solar,Enerpower,5.6 MW,Ireland,Cork,,,
+3544537,Whitegate Power Station,gas/oil,Bord Gáis Energy,445 MW,Ireland,Cork,WHITEGATE GENERATOR UNIT,220.0,0.9669166666666666
+1413017181,Aghada BESS 2,battery,ESB Generation and Wholesale Markets,150 MW,Ireland,Cork,AGHADA BESS,110.0,0.9669166666666666
+71762783,Aghada Power Station,gas/oil,ESB Generation and Wholesale Markets,963 MW,Ireland,Cork,AGHADA CT11 GENERATOR UNIT,220.0,0.9669166666666666
+1131251772,Aghada Battery Plant,battery,ESB Generation and Wholesale Markets,19 MW,Ireland,Cork,AGHADA 2 GENERATOR UNIT,220.0,0.9669166666666666
+1432108929,Lurrig Solar Farm,solar,IQ Solar Limited,~5 MW,Ireland,Cork,,,
+16381978,Crocane Wind Farm,wind,IQ Wind Limited,1.6 MW,Ireland,Cork,,,
+18642253,Carrigdangan Wind Farm,wind,Enerco Energy,54.3 MW,Ireland,Cork,CARRIGDANGAN WINDFARM,110.0,0.9700416666666668
+16089303,Knockaneden Wind Farm,wind,Mainstream Renewable Power,9.2 MW,Ireland,Kerry,,,
+18635216,Cleanrath Wind Farm,wind,Enerco Energy,42.6 MW,Ireland,Cork,CLEANRATH,110.0,0.9686666666666666
+15004209,Grousemount Wind Farm,wind,ESB Generation and Wholesale Markets,114 MW,Ireland,Kerry,GROUSEMOUNT WINDFARM,110.0,0.9686666666666666
+8555637,Coomagearlahy II Wind Farm,wind,,8.5 MW,Ireland,Kerry,COOMAGEARLAHY GENERATOR UNIT,110.0,0.9710416666666668
+421639262,Carrigadrohid Power Station,hydro,ESB Generation and Wholesale Markets,8 MW,Ireland,Cork,CARRIGADROHID GENERATOR UNIT,110.0,0.9702083333333335
+469577662,Inniscarra Power Station,hydro,ESB Generation and Wholesale Markets,19 MW,Ireland,Cork,INNISCARRA (LEE UNIT 1) GENERATOR UNIT,110.0,0.9712083333333333
+1356218066,Knockglass Solar Farm,solar,,7 MW,Ireland,Cork,KNOCKGLASS SOLAR FARM,110.0,0.9700416666666668
+15003820,Burren Wind Farm (Bawnmore 1),wind,,11.5 MW,Ireland,Cork,,,
+938619838,Coolroe Solar Farm,solar,EDF Renewables,5 MW,Ireland,Wexford,,,
+16383974,Lysaghtstown Solar Farm,solar,Voltalia,131 MW,Ireland,Cork,LYSAGHTSTOWN SOLAR FARM,110.0,0.9695833333333336
+15434344,Midas Wind Farm,wind,,32.45 MW,Ireland,Kerry,MIDAS GENERATOR UNIT,110.0,0.9710416666666668
+15459640,Coomagearlaghy I Wind Farm,wind,,45 MW,Ireland,Kerry,COOMAGEARLAHY GENERATOR UNIT,110.0,0.9710416666666668
+15459641,Coomagearlaghy III Wind Farm,wind,,32.5 MW,Ireland,Kerry,COOMAGEARLAHY GENERATOR UNIT,110.0,0.9710416666666668
+15003805,Carriganima Wind Farm (Bawnmore 2),wind,,13.8 MW,Ireland,Cork,,,
+14170272,Caherdowney Wind Farm,wind,Energia,9.2 MW,Ireland,Cork,,,
+15003841,Clydaghroe Wind Farm,wind,Energia,4.6 MW,Ireland,Kerry,,,
+14170265,Curragh Wind Farm,wind,SSE Renewables,18.4 MW,Ireland,Cork,,,
+14170276,Coomacheo Wind Farm,wind,SSE Renewables,41.4 MW,Ireland,Cork,COOMACHEO GENERATOR UNIT,110.0,0.970875
+14170264,Gneeves Wind Farm,wind,SWS Gneeves Wind Farm Limited,9.35 MW,Ireland,Cork,,,
+14171003,Knockduff Wind Farm,wind,Invis Energy,65 MW,Ireland,Cork,,,
+14170216,Boggeragh Wind Farm,wind,Green Energy Company Ltd.,57 MW,Ireland,Cork,BOGGERAGH 2 WINDFARM,110.0,0.9666250000000001
+14170215,Carrigcannon Wind Farm,wind,Energia,23 MW,Ireland,Cork,,,
+15261515,Scartaglen Wind Farm,wind,Scart Energy,37.5 MW,Ireland,Kerry,SCARTAGLEN 1 WINDFARM,110.0,0.9749999999999998
+14166539,Cordal Wind Farm,wind,Statkraft,89.6 MW,Ireland,Kerry,CORDAL 1 WINDFARM,110.0,0.9749999999999998
+14166540,Mount Eagle Wind Farm,wind,ESB Generation and Wholesale Markets,6.8 MW,Ireland,Kerry,,,
+15261630,Taurbeg Wind Farm,wind,Renewable Energy Systems,25.3 MW,Ireland,Cork,TAURBEG WIND FARM,110.0,0.9783750000000001
+15261876,Knockacummer Wind Farm,wind,Greencoat Renewables,100 MW,Ireland,Cork,KNOCKACUMMER WIND FARM,110.0,0.9734583333333334
+14352926,Cahercullenagh Upper Wind Farm,wind,Invis Energy,9.35 MW,Ireland,Kerry,,,
+14352844,Muingnaminnane Wind Farm,wind,Energia,15 MW,Ireland,Kerry,MUINGNAMINNANE GENERATOR UNIT,110.0,0.9799166666666667
+461006592,Tylagh Wind Farm,wind,,yes,Ireland,Kerry,,,
+15261283,Woodhouse Wind Farm,wind,ESB Generation and Wholesale Markets,20 MW,Ireland,Waterford,WOODHOUSE WIND FARM,110.0,0.9702916666666668
+16089331,Barranafaddock Wind Farm,wind,Barranafaddock Sustainable Electricity Limited,34.2 MW,Ireland,Waterford,BARRANAFADDOCK WINDFARM,110.0,0.9730833333333333
+16089382,Ballycurreen Wind Farm,wind,,5 MW,Ireland,Waterford,,,
+1357547992,Rathnaskilloge Solar Farm - Curraheen Array,solar,Highfield Solar,65,Ireland,Waterford,RATHNASKILLOGE SOLAR FARM,110.0,0.9699583333333334
+1386881791,Rathnaskilloge Solar Farm,solar,Highfield Solar,65,Ireland,Waterford,RATHNASKILLOGE SOLAR FARM,110.0,0.9699583333333334
+1419351580,Rathnaskilloge Solar Farm - Glen East Array,solar,Highfield Solar,65,Ireland,Waterford,RATHNASKILLOGE SOLAR FARM,110.0,0.9699583333333334
+1419193221,Rathnaskilloge Solar Farm - Glen West Array,solar,Highfield Solar,65,Ireland,Waterford,RATHNASKILLOGE SOLAR FARM,110.0,0.9699583333333334
+15269795,Foyle Wind Farm,wind,Art Generation Ltd,9.6 MW,Ireland,Kilkenny,,,
+11113898,Killhills Wind Farm,wind,Greencoat Renewables,37.6 MW,Ireland,Tipperary,KILL HILL WIND FARM LIMITED,110.0,0.9786250000000001
+14166538,Coollegrean Wind Farm,wind,Element Power,17.5 MW,Ireland,Kerry,COOLLEGREAN WINDFARM,110.0,0.9749999999999998
+15459529,Knockawarriga Wind Farm,wind,Bord Gáis Energy,22.5 MW,Ireland,Limerick,KNOCKAWARRIGA 1 WINDFARM,110.0,0.9829166666666665
+16874661,Ballincollig Hill Wind Farm,wind,,15 MW,Ireland,Kerry,BALLINCOLLIG HILL GENERATOR UNIT,110.0,0.9806666666666665
+15003998,Glanaruddery Wind Farm,wind,Greencoat Renewables,36 MW,Ireland,Kerry,GLANARUDDERY 1 WINDFARM,110.0,0.9816249999999999
+14352530,Tursillagh Wind Farm,wind,Saorgus Energy Ltd.,22 MW,Ireland,Kerry,TURSILLAGH WINDFARM,110.0,0.9806666666666665
+14352924,Maghanknockane Wind Farm,wind,Invis Energy,12 MW,Ireland,Kerry,,,
+15261907,Dromdeeveen Windfarm,wind,Reirk Energy Ltd,28 MW,Ireland,Limerick,DROMDEEVEEN WINDFARM,110.0,0.9740000000000002
+14352925,Knocknagoum Windfarm,wind,Invis Energy,23 MW,Ireland,Kerry,,,
+14170574,Dromadda Beg Wind Farm,wind,Innogy,10.2 MW,Ireland,Kerry,,,
+14352678,Beenageeha Wind Farm,wind,B9,3.96 MW,Ireland,Kerry,,,
+1332848482,Avonbeg Battery Storage,battery,NTR,yes,Ireland,Wexford,AVONBEG BESS,110.0,0.9781666666666666
+1311893515,Avonbeg Solar Farm,solar,NTR,yes,Ireland,Wexford,AVONBEG BESS,110.0,0.9781666666666666
+14350678,Richfield Wind Farm,wind,SSE Renewables,27 MW,Ireland,Wexford,RICHFIELD GENERATOR UNIT,110.0,0.975666666666667
+16358287,Gibbet Hill Wind Farm,wind,ABO Wind,15 MW,Ireland,Wexford,GIBBET HILL WINDFARM,110.0,0.9774166666666666
+14382843,Ballaman Wind Farm,wind,Highfield Renewable Energy,3.6 MW,Ireland,Wexford,,,
+508682529,Knocknalour Wind Farm,wind,Knocknalour Wind Farm Ltd,9.2 MW,Ireland,Wexford,,,
+444429695,Cronelea Wind Farm,wind,,14.2 MW,Ireland,Wicklow,,,
+358966515,Poulaphouca Power Station,hydro,ESB Generation and Wholesale Markets,30 MW,Ireland,Kildare,LIFFEY 1 GENERATOR UNIT,110.0,0.9859166666666667
+508643903,Arthurstown Landfill,gas/oil,,22 MW,Ireland,Kildare,ARTHURSTOWN 1(ESB) GENERATOR UNIT,110.0,1.0011250000000003
+15261282,Ballycumber Wind Farm,wind,NTR,19.2 MW,Ireland,Wicklow,BALLYCUMBER WINDFARM,110.0,0.9899583333333332
+819991159,Ballyduff Wind Farm,wind,Ballyduff Wind Farm Ltd,4 MW,Ireland,Wexford,,,
+439828402,Ballycadden Wind Farm,wind,Ballycadden Wind Farm Ltd,24 MW,Ireland,Wexford,BALLYCADDEN WIND FARM,110.0,0.9774166666666666
+690082329,Ballynancoran Wind Farm,wind,Ballynancoran Wind Farm Ltd (Energia),4.6 MW,Ireland,Wexford,,,
+1051140191,Porterstown BESS,battery,Gore Street Energy,30 MW,Ireland,Kildare,PORTERSTOWN BATTERY,110.0,1.0011250000000003
+15262053,Rosspile Solar Farm,solar,Highfield Energy,95 MW,Ireland,Wexford,ROSSPILE SOLAR,110.0,0.9726250000000002
+938616405,Curraghmartin Solar Farm,solar,EDF Renewables,4 MW,Ireland,Kilkenny,,,
+14290978,Ballymartin Wind Farm,wind,Bord Gáis Energy,16.1 MW,Ireland,Kilkenny,BALLYMARTIN WIND FARM PHASE 1,110.0,0.9709166666666668
+15261309,Beallough Wind Farm,wind,Tornado Electrical Ltd,1.7 MW,Ireland,Waterford,,,
+15085042,Rahora Wind Farm,wind,Ecopower,4.5 MW,Ireland,Kilkenny,,,
+334109747,Great Island Power Station,gas/oil,SSE Thermal,430 MW,Ireland,Wexford,GREAT ISLAND CCGT,220.0,0.9680416666666666
+14995493,Gortahile Wind Farm,wind,ABO Wind,20 MW,Ireland,Laois,GORTAHILE WINDFARM LTD GENERATOR UNIT,110.0,0.9857916666666665
+12488670436,Moanvane Windfarm,wind,Statkraft,57.6 Mw,Ireland,Offaly,MOANVANE WINDFARM,110.0,0.976375
+16364207,Cushaling Wind Farm,wind,Statkraft,55.8 MW,Ireland,Offaly,CUSHALING POWER,110.0,0.9751249999999999
+900812629,Davidstown Solar Farm,solar,Davidstown Renewables Ltd,5 MW,Ireland,Wexford,,,
+15269842,Castledockrell Wind Farm,wind,Castledockrell Wind Group Ltd,41.4 MW,Ireland,Wexford,CASTLEDOCKRELL WINDFARM (GEN UNIT),110.0,0.9774166666666666
+14995512,Greenoge Wind Farm,wind,Greenoge Windfarm Ltd,7.7 MW,Ireland,Carlow,,,
+438130917,Golden Falls Power Station,hydro,ESB Generation and Wholesale Markets,4 MW,Ireland,Kildare,LIFFEY 2 GENERATOR UNIT,110.0,0.9859166666666667
+14473018,Cloncreen Wind Farm,wind,Bord na Móna,75.6 MW,Ireland,Offaly,CLONCREEN WIND FARM,110.0,0.9750416666666667
+1209784405,Cushaling Wind Farm BESS,battery,Statkraft,20 MW,Ireland,Offaly,CUSHALING POWER,110.0,0.9751249999999999
+15447704,Esk Wind Farm,wind,Amazon,23 MW,Ireland,Cork,ESK WINDFARM,110.0,0.9666250000000001
+780294861,Dairygold Mallow CHP,gas/oil,,4 MW,Ireland,Cork,,,
+1194848491,Dromalour Solar Farm,solar,Amarenco Solar Energy,5 MW,Ireland,Cork,,,
+16074945,Kilberehert Wind Farm,wind,Metro Energy DAC,4.8 MW,Ireland,Cork,,,
+1036766900,Ballyhoura Wind Farm,wind,,18 MW,Ireland,Cork,KNOCKNATALLIG WINDFARM,110.0,0.9774999999999997
+16023975,Castlepook Wind Farm,wind,ESB Generation and Wholesale Markets,35 MW,Ireland,Cork,CASTLEPOOK WINDFARM,110.0,0.9774999999999997
+1245234481,Boolard Wind Farm,wind,NTR plc,5 MW,Ireland,Cork,,,
+16176460,Rathnacally Wind Farm,wind,NTR plc,6.4 MW,Ireland,Cork,,,
+1277881326,Golden Vale Charleville CHP,gas/oil,,4.7 MW,Ireland,Cork,,,
+1208620277,Bruree Hydro,hydro,,132 kW,Ireland,Limerick,,,
+16074962,Kilmeedy Wind Farm,wind,Kilmeedy Windfarm Limited,4.6 MW,Ireland,Limerick,,,
+14170575,Cloghboola Wind Farm,wind,CGN Europe Energy Ireland Limited,48 MW,Ireland,Kerry,CLOGHBOOLA WIND FARM,110.0,0.9816249999999999
+15328648,Mauricetown Wind Farm,wind,Highfield Energy,13.8 MW,Ireland,Limerick,MAURICETOWN WINDFARM,110.0,0.9740000000000002
+14352616,Cloghaneleskirt Wind Farm,wind,Cloghaneleskirt Wind Farm Ltd,11.5 MW,Ireland,Kerry,CLOGHANALESKIRT WINDFARM,110.0,0.9816249999999999
+15444613,Knockawarriga II Wind Farm,wind,,7.5 MW,Ireland,Limerick,KNOCKAWARRIGA 2 WINDFARM,110.0,0.9828333333333332
+15328649,Gortnacloghy Wind Farm,wind,Highfield Renewable Energy,4.4 MW,Ireland,Limerick,,,
+15328650,Ballagh Wind Farm,wind,Gaelectric,4.6 MW,Ireland,Limerick,,,
+15875751,Pallas Wind Farm,wind,The Renewables Infrastructure Group,53.8 MW,Ireland,Kerry,PALLAS GENERATOR UNIT,110.0,0.9802083333333332
+15459802,Tournafulla Wind Farm,wind,SSE Renewables,27 MW,Ireland,Limerick,TOURNAFULLA GENERATOT UNIT,110.0,0.9829166666666665
+15459801,Rathcahill Wind Farm,wind,SSE Renewables,12.5 MW,Ireland,Limerick,RATHCAHILL WEST WINDFARM,110.0,0.9856249999999999
+15459696,Athea Wind Farm,wind,SSE Renewables,34 MW,Ireland,Limerick,ATHEA WIND FARM,110.0,0.982958333333333
+14170859,Dromada Wind Farm,wind,SSE Renewables,28.5 MW,Ireland,Limerick,DROMADA WINDFARM GENERATOR UNIT,110.0,0.9828333333333332
+14352310,Grouselodge Wind Farm,wind,ESB Generation and Wholesale Markets,15 MW,Ireland,Limerick,GROUSELODGE WINDFARM (GEN UNIT),110.0,0.9856249999999999
+15506980,Carrons Wind Farm,wind,Windsource,4.6 MW,Ireland,Limerick,,,
+1000355101,Tullahennel Wind Farm (South),wind,Ronaver Energy Ltd,25.65 MW,Ireland,Kerry,,,
+1000355066,Tullahennel Wind Farm (North),wind,Ronaver Energy Ltd,11.4 MW,Ireland,Kerry,,,
+14350730,Leanamore Wind Farm,wind,SSE Renewables,18 MW,Ireland,Kerry,LEANAMORE WINDFARM,110.0,0.9841249999999998
+15422597,Curraghderrig Wind Farm,wind,Curraghderrig Wind,4.6 MW,Ireland,Kerry,,,
+15434545,Beale Hill Wind Farm,wind,Ameresco,yes,Ireland,Kerry,,,
+935064792,Kelwin-1 Compound,battery,Statkraft,4.6 MW,Ireland,Kerry,KELWIN POWER PLANT,110.0,0.9841249999999998
+744115147,Kelwin-2 BESS,battery,Statkraft,26 MW,Ireland,Kerry,KELWIN POWER PLANT,110.0,0.9841249999999998
+201581579,Moneypoint Power Station,gas/oil,ESB Generation and Wholesale Markets,915 MW,Ireland,Clare,MONEYPOINT 1 GENERATOR UNIT,380.0,0.9868750000000001
+9767339,Moneypoint Wind Farm,wind,ESB Generation and Wholesale Markets,17.25 MW,Ireland,Clare,MONEYPOINT WINDFARM,110.0,0.9847083333333333
+15328446,Kilathmoy Wind Farm,wind,Statkraft,23.1 MW,Ireland,Limerick,,,
+885354526,Kilathmoy BESS,battery,Statkraft,11 MW,Ireland,Kerry,,,
+1213728520,Gortadroma Landfill Gas,waste,Limerick City and County Council,3.2 MW,Ireland,Limerick,,,
+16785759,Kiltumper Wind Farm,wind,,4.7 MW,Ireland,Clare,,,
+16176521,Carrownaweelaun Wind Farm,wind,,4.6 MW,Ireland,Clare,,,
+15004119,Moanmore Wind Farm,wind,,14 MW,Ireland,Clare,MOANMORE WINDFARM GENERATOR UNIT,110.0,0.9846249999999999
+919486425,Sealrock Power Plant,gas/oil,RUSAL,162 MW,Ireland,Limerick,SEALROCK 3 GENERATOR UNIT,110.0,0.9751249999999999
+15004120,Tullabrack Wind Farm,wind,,13.8 MW,Ireland,Clare,TULLABRACK WINDFARM,110.0,0.9846249999999999
+15004151,Sorrell Island (Glenmore) Wind Farm,wind,Invis Energy,34.2 MW,Ireland,Clare,SORRELL ISLAND 1 WINDFARM,110.0,0.9835833333333331
+15865566,Cahermurphy wind farm,wind,,7.05 MW,Ireland,Clare,,,
+15865682,Glencarbry Wind Farm,wind,Greencoat Renewables,35.6 MW,Ireland,Tipperary,GLENCARBRY WINDFARM,110.0,0.9784583333333332
+14995614,Glenough Wind Farm,wind,ABO Wind,35 MW,Ireland,Tipperary,GLENOUGH WINDFARM,110.0,0.9784583333333332
+15865652,Hollyford Wind Farm,wind,Energia,9 MW,Ireland,Tipperary,,,
+14995581,Garracummer Wind Farm,wind,Bord Gáis Energy,42.5 MW,Ireland,Tipperary,GARRACUMMER WIND FARM LTD,110.0,0.9784583333333332
+14350634,An Cnoc Wind Farm,wind,Greencoat Renewables,11.5 MW,Ireland,Tipperary,,,
+15269794,Ballybay Wind Farm,wind,Ballybay Wind Farm Limited,13.8 MW,Ireland,Kilkenny,BALLYBAY WIND FARM,110.0,0.9779583333333332
+16719848,Knockastanna Wind Farm,wind,SSE Renewables,6 MW,Ireland,Limerick,,,
+17684768,Lisdowney Wind Farm,wind,Greencoat Renewables,10 MW,Ireland,Kilkenny,,,
+16023808,Cappawhite B wind farm,wind,ABO Wind,14.4 MW,Ireland,Tipperary,CAPPAWHITE B WINDFARM,110.0,0.9784583333333332
+16356390,Cappawhite Wind Farm,wind,ESB Generation and Wholesale Markets,51 MW,Ireland,Tipperary,CAPPAWHITE,110.0,0.9784583333333332
+43139383,Ardnacrusha Hydroelectric Power Station,hydro,ESB Generation and Wholesale Markets,86 MW,Ireland,Clare,ARDNACRUSHA 1 GENERATOR UNIT,110.0,0.9839583333333333
+10664357,Sonnagh Old Wind Farm,wind,Sonnagh Old Windfarm,7.65 MW,Ireland,Galway,,,
+14290829,Lisheen Mines Wind Farm,wind,Ørsted,88.8 MW,Ireland,Tipperary,LISHEEN WINDFARM PHASE 1,110.0,0.9731666666666666
+14290828,Bruckana Wind Farm,wind,Bord na Móna,42 MW,Ireland,Laois,BRUCKANA WIND FARM LIMITED,110.0,0.9731666666666666
+16358268,Curraghgraigue Upper Wind Farm,wind,,5.1 MW,Ireland,Tipperary,,,
+14166957,Ballinveny Wind Farm,wind,Highfield Renewable Energy,2.55 MW,Ireland,Tipperary,,,
+9195703,Booltiagh Wind Farm,wind,Brookfield Renewable Partners,30 MW,Ireland,Clare,,,
+15004146,Letteragh Wind Farm,wind,Greencoat Renewables,14.1 MW,Ireland,Clare,,,
+15004166,Boolynagleragh Wind Farm,wind,Invis Energy,40 MW,Ireland,Clare,,,
+14167465,Slievecallan Wind Farm,wind,Brookfield Renewable Partners,72 MW,Ireland,Clare,,,
+14175147,Ballinlough Wind Farm,wind,Highfield Renewable Energy,2.55 MW,Ireland,Tipperary,,,
+14290857,Monaincha Wind Farm,wind,Greencoat Renewables,36 MW,Ireland,Tipperary,MONAINCHA WIND FARM,110.0,0.9808333333333331
+15506985,Skehanagh Wind Farm,wind,Skehanagh Wind Farm Ltd,4.25 MW,Ireland,Tipperary,,,
+13069311,Carrig Wind Farm,wind,,2.55,Ireland,Tipperary,,,
+886108560,Shannonbridge 100MW BESS,battery,Lumcloon Energy Limited,100 MW,Ireland,Offaly,SHANNONBRIDGE BESS A1,220.0,0.9898333333333335
+14252760,Meenwaun Wind Farm,wind,Element Power,10 MW,Ireland,Offaly,,,
+15261958,Cloghan Wind Farm,wind,Statkraft,34.2 MW,Ireland,Offaly,CLOGHAN WIND FARM,110.0,0.9884999999999997
+441087086,Lumcloon 100MW BESS,battery,Lumcloon Energy Limited,100 MW,Ireland,Offaly,LUMCLOON ESS 1,110.0,0.9884999999999997
+15262354,Leabeg Wind Farm,wind,Gaelectric,4.6 MW,Ireland,Offaly,,,
+1127876123,Hortland Solar Farm,solar,Neoen,25 MW,Ireland,Kildare,HORTLAND SOLAR FARM,110.0,0.9984583333333331
+1037292091,Gorman BESS,battery,Iberdrola,50 MW,Ireland,Meath,GORMAN BESS,110.0,1.0028333333333335
+328490198,Cushaling Power Plant,gas/oil,Bord na Móna,116 MW,Ireland,Offaly,CUSHALING POWER,110.0,0.9751249999999999
+324120209,Edenderry Power Plant,biomass/biogas,Bord na Móna,124 MW,Ireland,Offaly,EDENDERRY POWER SUPPLY,110.0,0.9751249999999999
+14170964,Mountlucas Wind Farm,wind,Bord na Móna,84 MW,Ireland,Offaly,MOUNT LUCAS WIND FARM LIMITED,110.0,0.976875
+334099892,Rhode Power Station,gas/oil,SSE Thermal,104 MW,Ireland,Offaly,RHODE PEAKING 1 GENERATOR UNIT,110.0,0.9939583333333332
+16268753,Yellow River Wind Farm,wind,SSE Renewables,104.4 MW,Ireland,Offaly,YELLOW RIVER WINDFARM,110.0,0.9939583333333332
+1231160643,Drehid Landfill Gas Utilisation Station,gas/oil,Bord na Móna,5.6 MW,Ireland,Kildare,,,
+1190756189,Timahoe North Solar Farm,solar,Bord na Móna;ESB,108 MW,Ireland,Kildare,TIMAHOE NORTH SOLAR FARM,110.0,0.9975
+17981568,Clonfad Solar Farm,solar,Statkraft,175 MW,Ireland,Westmeath,,,
+15003858,Teevurcher Wind Farm,wind,NTR,10.25 MW,Ireland,Meath,,,
+14139656,Gartnaneane Wind Farm,wind,SSE Renewables,15 MW,Ireland,Cavan,GARTNANEANE GENERATOR UNIT,110.0,1.001375
+1112066386,Liffey Meats Solar Farm,solar,,yes,Ireland,Cavan,,,
+13783580,Raragh Wind Farm,wind,Raragh Developments Limited (Mainstream Renewable Power),11.5 MW,Ireland,Cavan,RARAGH 2 WINDFARM,110.0,1.001375
+15019644,Mountain Lodge Wind Farm,wind,ESB Generation and Wholesale Markets;Galetech Energy,37.5 MW,Ireland,Cavan,MOUNTAIN LODGE WIND FARM,110.0,0.996125
+15447921,Carrickallen Wind Farm,wind,Galetech Energy and Greencoat Renewables,20 MW,Ireland,Cavan,CARRICKALLEN WINDFARM,110.0,0.9973749999999998
+14139554,Bindoo Wind Farm,wind,SSE Renewables,48 MW,Ireland,Cavan,BINDOO GENERATOR UNIT,110.0,0.996125
+14355704,Mullananalt Wind Farm,wind,SSE Renewables,7.5 MW,Ireland,Monaghan,,,
+42742683,Leixlip Dam,hydro,ESB Generation and Wholesale Markets,4 MW,Ireland,Dublin,LIFFEY 4 GENERATOR UNIT,110.0,0.9859166666666667
+18563627,South Meath Solar Farm,solar,Greencoat Renewables,80.5 MW,Ireland,Meath,,,
+938614387,Blusheens Solar Farm,solar,EDF Renewables,8 MW,Ireland,Wexford,,,
+11113896,Carnsore Wind Farm,wind,Hibernian Wind Power (ESB),11.9 MW,Ireland,Wexford,CARNSORE POINT GENERATOR UNIT,110.0,0.975666666666667
+16384618,Tullabeg Solar Farm,solar,Voltalia,83.9 MW,Ireland,Wexford,TULLABEG SOLAR FARM,110.0,0.9813750000000002
+14126114,Turlough Hill Power Station,hydro,ESB Generation and Wholesale Markets,292 MW,Ireland,Wicklow,TURLOUGH HILL 1 GENERATOR UNIT,220.0,0.9978750000000001
+1132970592,Kylemore Way BESS,battery,ESB Generation and Wholesale Markets,30 MW,Ireland,Dublin,KYLEMORE BESS,220.0,1.0009583333333332
+1429775457,Gorey Solar Farm,solar,NTR,7 MW,Ireland,Wexford,GOREY BESS,110.0,0.9837083333333334
+9379207,Ballywater Wind Farm,wind,,42 MW,Ireland,Wexford,BALLYWATER WINDFARM,110.0,0.977125
+14180057,Raheenleagh Wind Farm,wind,Raheenleagh Power DAC (Coillte and ESB),35.2 MW,Ireland,Wicklow,RAHEENLEAGH,110.0,0.9899583333333332
+1055962441,Millvale Solar Farm,solar,BNRGN Millvale Ltd (Bord Gáis Energy;Neoen),15 MW,Ireland,Wicklow,,,
+706284590,Huntstown Bioenergy Plant,biomass/biogas,Energia,4.8 MW,Ireland,Dublin,HUNTSTOWN TEG,110.0,1.002375
+404371901,Huntstown Power Station,gas/oil,Energia,744 MW,Ireland,Dublin,HUNTSTOWN TEG,110.0,1.002375
+1375864837,Dublin Airport Solar Farm,solar,,9 MW,Ireland,Dublin,,,
+1480906487,Profile Park Power Station,gas/oil,Greener Ideas Ltd,102 MW,Ireland,Dublin,,,
+1419065116,Dunsink Power Station,gas/oil,Bioverda Power Systems Limited,yes,Ireland,Dublin,,,
+1346946702,Damastown Solar Farm,solar,Guerbet,2.4 MW,Ireland,Dublin,,,
+1298899439,Corduff Flexgen,gas/oil,ESB Generation and Wholesale Markets,65 MW,Ireland,Dublin,CORDUFF_OCGT,110.0,1.0064583333333332
+18566637,Ballymacarney Solar Farm,solar,Statkraft,56 MW,Ireland,Meath,,,
+458949392,Energy Centre,gas/oil,Dublin Airport Authority,13.4 MW,Ireland,Dublin,,,
+18566732,Fidorfe Solar Farm,solar,Statkraft,68 MW,Ireland,Meath,,,
+1126429691,Muckerstown Solar Farm,solar,Statkraft,48 MW,Ireland,Meath,,,
+1202435228,Harlockstown Solar Farm,solar,Statkraft,31.5 MW,Ireland,Meath,HARLOCKSTOWN SOLAR FARM,110.0,1.00575
+1067392136,Stephenstown BESS,battery,RWE,8.5 MW,Ireland,Dublin,,,
+14125776,Leitir Guingaid Leitir Peic Wind Farm,wind,Invis Energy,44 MW,Ireland,Galway,,,
+14125803,Indreabhán Wind Farm,wind,,3.3 MW,Ireland,Galway,,,
+14125777,Knockalough Wind Farm,wind,Invis Energy,35.2 MW,Ireland,Galway,KNOCKALOUGH WFPS,110.0,0.9842083333333331
+13068833,Galway Wind Park,wind,SSE Renewables,174 MW,Ireland,Galway,,,
+14355570,Gusta Gaoithe Wind Farm,wind,Invis Energy,101 MW,Ireland,Galway,,,
+15016231,Ballykinava Wind Farm,wind,Invis Energy,15 MW,Ireland,Mayo,,,
+15016232,Cloontooa Wind Farm,wind,Invis Energy,15 MW,Ireland,Mayo,,,
+179131619,Tynagh Energy Power Station,gas/oil,Tynagh Energy Limited,400 MW,Ireland,Galway,TYNAGH GENERATOR UNIT,220.0,0.9898749999999997
+15016233,Magheramore Wind Farm,wind,Invis Energy,15 MW,Ireland,Mayo,MAGHERAMORE WINDFARM,110.0,0.9891249999999999
+14139527,Roosky Wind Farm,wind,Gaelectric,4 MW,Ireland,Roscommon,,,
+1388402958,Biocore Environmental AD1,biomass/biogas,Biocore Environmental,1 MW,Ireland,Roscommon,,,
+14139525,Largan Hill Wind Farm,wind,,5.94 MW,Ireland,Roscommon,,,
+14290887,Geevagh Wind Farm,wind,,5.1 MW,Ireland,Sligo,,,
+14175138,Kingsmountain Wind Farm,wind,SSE Renewables,25 MW,Ireland,Sligo,KINGSMOUNTAIN GENERATOR UNIT,110.0,0.9790416666666668
+14374577,Derrysallagh Wind Farm,wind,Energia,32 MW,Ireland,Sligo,DERRYSALLAGH WINDFARM,110.0,0.9879583333333333
+14290946,Seltannaveeny Wind Farm,wind,Energia,4.6 MW,Ireland,Roscommon,,,
+182914658,West Offaly Power Station,distillate,ESB Generation and Wholesale Markets,280 MW,Ireland,Offaly,,,
+1042961411,Castlelost FlexGen,gas/oil,Lumcloon Energy Ltd,275 MW,Ireland,Westmeath,,,
+1132925463,Irishtown North Energy Storage Facility,battery,Highfield Storage Ltd,26 MW,Ireland,Westmeath,,,
+14139529,Sliabh Bawn Wind Farm,wind,Sliabh Bawn Power DAC,58 MW,Ireland,Roscommon,SLIABH BAWN WINDFARM,110.0,0.9969999999999999
+15261275,Kilronan Windfarm,wind,Kilronan Windfarm Limited,5 MW,Ireland,Roscommon,,,
+15507021,Snugborough Wind Farm,wind,Platina,13.5 MW,Ireland,Cavan,,,
+14995524,Corneen Wind Farm,wind,SSE Renewables,3 MW,Ireland,Cavan,,,
+15019323,Tullynahaw Wind Farm,wind,Tullynahaw Power Ltd. (ESB),22 MW,Ireland,Roscommon,TULLYNAHAW GENERATOR UNIT,110.0,0.9879583333333333
+15019326,Altagowlan Wind Farm,wind,,7.65 MW,Ireland,Roscommon,ALTAHULLION (1) WIND FARM,110.0,0.9839166666666666
+15019451,Spion Kop Wind Farm,wind,Arigna Fuels,1.2 MW,Ireland,Leitrim,,,
+16358231,Corry Mountain Wind Farm,wind,,4.8 MW,Ireland,Leitrim,,,
+15261206,Mace Upper Wind Farm,wind,Mace Upper Windfarm Limited,2.4 MW,Ireland,Mayo,,,
+15261213,Cuillalea Wind Farm,wind,Cuillalea Windfarm Ltd,5.1 MW,Ireland,Mayo,,,
+14139522,Raheen Barr Wind Farm,wind,Ecopower,13.6 MW,Ireland,Mayo,RAHEEN BARR WIND FARM,110.0,0.9863749999999999
+14139523,Derrynadivva Wind Farm,wind,Ecopower,15.3 MW,Ireland,Mayo,,,
+15261237,Bunnyconnellan Wind Farm,wind,Renewable Energy Systems,28 MW,Ireland,Mayo,BUNNYCONNELLAN WINDFARM,110.0,0.9691666666666667
+14175090,Lenanavea Wind Farm,wind,,4.5 MW,Ireland,Mayo,,,
+14167758,Bellacorick Wind Farm,wind,Bord na Móna,6.45 MW,Ireland,Mayo,,,
+14382925,Carrowleagh Wind Farm,wind,,39.1 MW,Ireland,Mayo,CARROWLEAGH WINDFARM,110.0,0.9691666666666667
+14167757,Oweninny Wind Farm,wind,Bord na Móna;ESB Generation and Wholesale Markets,192 MW,Ireland,Mayo,OWENINNY WIND FARM,110.0,0.9641666666666664
+19107171,Bunnahowen Wind Farm,wind,Gus Ruddy - Alt Turbines Co. Limited,yes,Ireland,Mayo,,,
+1132937943,Killala BESS,battery,Greencoat Renewables,10.8 MW,Ireland,Mayo,KILLALA BATTERY,110.0,0.9673333333333333
+334101858,Tawnaghmore Power Station,gas/oil,SSE Thermal,104 MW,Ireland,Mayo,TAWNAGHMORE PEAKING 1 GENERATOR UNIT,110.0,0.9673333333333333
+13068831,Killala Wind Farm,wind,Greencoat Renewables,20.4 MW,Ireland,Mayo,KILLALA WINDFARM,110.0,0.9673333333333333
+14382924,Black Lough Wind Farm,wind,,14 MW,Ireland,Sligo,BLACK LOUGH WFPS,110.0,0.9691666666666667
+14290939,Old Mill Wind Farm,wind,Storm,17.1 MW,Ireland,Monaghan,,,
+16383816,Drumlins Park Wind Farm,wind,Energia,48.8 MW,Ireland,Monaghan,DRUMLINS WINDFARM,110.0,0.9962499999999999
+15262429,Taghart Wind Farm,wind,Statkraft,23 MW,Ireland,Cavan,TAGHART WINDFARM,110.0,1.001375
+1067393040,Lisdrumdoagh Energy Storage Facility,battery,Highfield Storage Ltd,60 MW,Ireland,Monaghan,LISDRUMDOAGH BESS,110.0,0.9986250000000002
+15018499,Shantavny Scotch,wind,Tyrone Wind Energy Ltd,16.1 MW,NI,Tyrone,SHANTAVNY SCOTCH WIND FARM,110.0,0.9874583333333331
+14028097,Slieve Divena Wind Farm,wind,Greencoat Renewables,yes,NI,Tyrone,SLIEVE DIVENA WIND FARM,110.0,0.9874583333333331
+14028098,Slieve Divena II,wind,Greencoat Renewables,30 MW,NI,Tyrone,SLIEVE DIVENA 2 WIND FARM,110.0,0.9874583333333331
+13629062,Crockbaravally,wind,Golden Square Energy,7500 kW,NI,Tyrone,,,
+1231198636,Eshmore Wind Farm,wind,Energia,7.4 MW,NI,Tyrone,,,
+14374258,Altamuskin Wind Farm,wind,Energia,14.1 MW,NI,Tyrone,ALTAMUSKIN WIND FARM,110.0,0.9874583333333331
+14374276,Gortfinbar Wind Farm,wind,Energia,15 MW,NI,Tyrone,GORTFINBAR WIND FARM,110.0,0.9878333333333335
+449973224,Crockagarran Wind Farm,wind,ESB Generation and Wholesale Markets,17.5 MW,NI,Tyrone,CROCKAGARRAN WIND FARM,110.0,0.9936250000000001
+1317981898,Knockharley Landfill,gas/oil,Starrus LFG Limited,yes,Ireland,Meath,,,
+19826086,Belpatrick Wind Farm,wind,,yes,Ireland,Louth,,,
+1051166562,Gaskinstown Solar Farm,solar,Highfield Solar,70 MW,Ireland,Meath,GASKINSTOWN SOLAR FARM,110.0,1.0064583333333332
+714011578,Garballagh Lower Solar Farm,solar,Highfield Energy,95 MW,Ireland,Meath,,,
+12864418,Garves Wind Farm,wind,Energia,15 MW,NI,Antrim,GARVES WIND FARM,110.0,0.9834166666666668
+800715146,Finvoy Road Solar Farm,solar,,5.9 MW,NI,Antrim,,,
+485027251,Bann Road Solar Farm,solar,Elgin Energy,46 MW,NI,Antrim,,,
+718919380,Bann Road (Tullaghans Road),solar,,25 MW,NI,Antrim,,,
+8384695,Slieve Rushen Wind Farm,wind,B9 Energy,54 MW,NI,Fermanagh,SLIEVE RUSHEN WINDFARM,110.0,0.9878333333333332
+1053031491,Molly Mountain,wind,,15 MW,NI,Fermanagh,MOLLY MOUNTAIN WIND FARM,110.0,0.9878333333333332
+494789584,Tullynamoyle Wind Farm,wind,Energia,9 MW,Ireland,Leitrim,TULLYNAMOYLE 3 WINDFARM,110.0,0.9886666666666665
+15313000,Faughary Wind Farm,wind,Gaelectric,6 MW,Ireland,Leitrim,,,
+19826187,Ora More Wind Farm,wind,,15 MW,NI,Fermanagh,ORA MORE WIND FARM,110.0,0.9887916666666666
+16780332,Teiges Wind Farm,wind,Energia Group,12.5MW,NI,Fermanagh,TEIGES WIND FARM,110.0,0.9874583333333331
+821985754,Callagheen Windfarm,wind,Callagheen Wind Farm Ltd (Scottish Power Renewables),16.9 MW,NI,Fermanagh,CALLAGHEEN WIND FARM,110.0,0.9887916666666666
+1214563590,Hunter's Hill/Lendrum's Bridge Wind Farm,wind,ESB,20 MW,NI,Tyrone,HUNTER'S HILL WIND FARM,110.0,0.9862500000000001
+1214782649,Screggagh Wind Farm,wind,WPO,20 MW,NI,Tyrone,SCREGGAGH WIND FARM,110.0,0.9862500000000001
+15019473,Moneenatieve Wind Farm,wind,Moneenatieve Wind Farm Ltd,4.25 MW,Ireland,Leitrim,,,
+14291011,Black Banks Wind Farm,wind,ESB Generation and Wholesale Markets,10.2 MW,Ireland,Leitrim,,,
+16358275,Garvagh Glebe Wind Farm,wind,Garvagh Glebe Power Ltd (ESB),26 MW,Ireland,Leitrim,GARVAGH GLEBE GENERATOR UNIT,110.0,0.9879583333333333
+14350684,Dunneill Wind Farm,wind,SSE Renewables,11.1 MW,Ireland,Sligo,DUNNEIL WINDFARM (KINGSMOUNTAIN PHASE 2),110.0,0.9790416666666668
+15312997,Carrickeeny Wind Farm,wind,IKEA,8 MW,Ireland,Leitrim,,,
+14290912,Shannagh Wind Farm,wind,Shannagh Wind Farm Limited,2.7 MW,Ireland,Donegal,,,
+421640632,Cliff Hydroelectric Power Station,hydro,ESB Generation and Wholesale Markets,20 MW,Ireland,Donegal,ERNE 2 GENERATOR UNIT,110.0,0.980625
+3156078,Cathleen's Fall Hydroelectric Power Station,hydro,ESB Generation and Wholesale Markets,45 MW,Ireland,Donegal,ERNE 1 GENERATOR UNIT,110.0,0.980625
+14166524,Tappaghan Mountain wind farm,wind,,28.5 MW,NI,Fermanagh,TAPPAGHAN WIND FARM,110.0,0.9862500000000001
+9607854,Acres Wind Farm,wind,Element Power,17.1 MW,Ireland,Donegal,ACRES WINDFARM,110.0,0.9810833333333336
+1001921827,Cornavarrow Wind Farm,wind,Energia,38.4 MW,NI,Tyrone,CORNAVARROW WIND FARM,110.0,0.9847916666666667
+1001934342,Thornog Wind Farm,wind,Energia,20 MW,NI,Tyrone,THORNOG WIND FARM,110.0,0.9783749999999999
+9296897,Lough Hill,wind,B9 / Renewable Energy Systems (RES),10.5 MW,NI,Tyrone,,,
+15018428,Castlecraig Wind Farm,wind,Renewable Energy Systems (RES),25 MW,NI,Tyrone,CASTLECRAIG WIND FARM,110.0,0.9847916666666667
+9296910,Bin Mountain,wind,,9 MW,NI,Tyrone,,,
+1051754706,Tievenamenta Wind Farm,wind,SSE Renewables,34.5 MW,NI,Tyrone,TIEVENAMEENTA WIND FARM,110.0,0.9783749999999999
+706302417,Crighshane Wind Farm,wind,Energia,32 MW,NI,Tyrone,CRIGHSHANE WIND FARM,110.0,0.9783749999999999
+1001931544,Slieveglass Wind Farm,wind,Energia,6.9 MW,NI,Tyrone,,,
+706307586,Seegronan Wind Farm,wind,Seegronan Windfarm Limited,14.1 MW,NI,Tyrone,SEEGRONAN WIND FARM,110.0,0.9783749999999999
+9316025,Church Hill Windfarm,wind,Energia,18.4 MW,NI,Tyrone,CHURCH HILL WIND FARM,110.0,0.9783749999999999
+15016149,Meenadreen Wind Farm,wind,Energia,95 MW,Ireland,Donegal,MEENADREEN SOUTH 2 WINDFARM,110.0,0.9760416666666666
+14075720,Bessy Bell Wind Farm,wind,SSE Renewables,14 MW,NI,Tyrone,,,
+15313056,Cornacahan Hill Wind Farm,wind,,2.7 MW,Ireland,Donegal,,,
+11113897,Carrane Hill Wind Farm,wind,Olivern Ltd (ESB),3.4 MW,Ireland,Sligo,,,
+15061793,Gweedore Wind Farm,wind,Gweedore Wind Farm Limited,17.25 MW,Ireland,Donegal,,,
+15313054,Airoshin Wind Farm,wind,Energia,12 MW,Ireland,Donegal,AIROSHIN GENERATOR UNIT,110.0,0.97925
+14383054,Killen Hill Wind Farm,wind,,6.9 MW,Ireland,Donegal,,,
+14383053,Clogheravaddy Wind Farm,wind,ABO Wind,10.35 MW,Ireland,Donegal,CLOGHERAVADDY WF 2,110.0,0.97925
+15313026,Corkermore Wind Farm,wind,Energia,10 MW,Ireland,Donegal,,,
+15313063,Loughderryduff Wind Farm,wind,Highfield Renewable Energy,7.65 MW,Ireland,Donegal,,,
+627439520,Cronacarkfree Wind Farm,wind,Cronacarkfree Wind Ltd,yes,Ireland,Donegal,,,
+16358204,Burtonport Wind Farm,wind,Burtonport Fisheries,0.66,Ireland,Donegal,,,
+177481632,Clady Hydroelectric Station,hydro,ESB Generation and Wholesale Markets,4.2 MW,Ireland,Donegal,CLADY GENERATING STATION,110.0,0.97925
+15061792,Cronalaght Wind Farm,wind,Gineadoir Gaoithe Teoranta,5 MW,Ireland,Donegal,CRONALAGHT 2,110.0,0.9784583333333332
+9491857,Barnesmore Wind Farm,wind,ScottishPower Renewables,15 MW,Ireland,Donegal,BARNESMORE (GOLAGH) WINDFARM,110.0,0.9764999999999998
+14167417,Meenbog Wind Farm,wind,Planree Ltd,50 MW,Ireland,Donegal,,,
+14075737,Owenreagh,wind,EF Energy,5 MW,NI,Tyrone,,,
+14186285,Meenagrauv Wind Farm,wind,Redwind Energy Limited,yes,Ireland,Donegal,,,
+15016620,Meenanilta Windfarm,wind,Redwind Energy Limited,4.95 MW,Ireland,Donegal,,,
+1001614044,Drumkee Battery Storage,battery,Drumkee Energy Limited (Low Carbon Storage Ireland Ltd),50 MW,NI,Tyrone,DRUMKEE BATTERY,110.0,0.9932916666666666
+746012677,Solar Farm,solar,,4.9 MW,NI,Derry,,,
+1195952453,Brackagh Quarry Windfarm,wind,RES Group,6 MW,NI,Derry,,,
+15018403,Crockandun Windfarm,wind,Crockandun Wind Farm Limited,18 MW,NI,Derry,CROCKANDUN WIND FARM,110.0,0.9878333333333335
+1414702183,Corlacky Hill Wind Farm,wind,Renewable Energy Systems,47 MW,NI,Derry,,,
+9285684,Cregganconroe Wind Farm,wind,Gaelectric Developments/ CGN Europe Energy,13.8 MW,NI,Tyrone,CREGGANCONROE WIND FARM,110.0,0.9878333333333335
+15018404,Eglish Mountain Wind Farm,wind,ESB (Northern Wind Power),13.8 MW,NI,Derry,EGLISH WIND FARM,110.0,0.9829583333333334
+11198794,Slieve Kirk Wind Farm,wind,SSE,27.6 MW,NI,Derry,SLIEVE KIRK WIND FARM,110.0,0.9812916666666668
+15018413,Carrickatane Wind Farm,wind,,20700 kW,NI,Tyrone,CARRICKATANE WINDFARM,110.0,0.9829583333333334
+11198795,Brockaghboy Wind Farm,wind,Greencoat UK Wind,47.5 MW,NI,Derry,BROCKAGHBOY,110.0,0.9754583333333332
+9299070,Altahullion Phase II,wind,,11.7 MW,NI,Derry,ALTAHULLION (2) WIND FARM,110.0,0.9839166666666666
+9298997,Glenconway 2,wind,,27.6 MW,NI,Derry,,,
+9298972,Altahullion Wind Farm,wind,,26 MW,NI,Derry,ALTAHULLION (1) WIND FARM,110.0,0.9839166666666666
+9298973,Glenconway Wind Farm,wind,SSE Renewables,18.4 MW,NI,Derry,,,
+616340682,Wind Farm,wind,,yes,NI,Derry,,,
+1037306432,Evishagaran Wind Farm,wind,ERG S.p.A.,35 MW,NI,Derry,EVISHAGARAN WINDFARM,110.0,0.9759583333333334
+1056789418,Craiggore Wind Farm,wind,ERG S.p.A.,23.5 MW,NI,Derry,CRAIGGORE WINDFARM,110.0,0.9759583333333334
+9300048,Dunmore Wind Farm,wind,TCI Renewables,21 MW,NI,Derry,DUNMORE WIND FARM,110.0,0.9834166666666668
+460077819,Rigged Hill Wind Farm,wind,Scottish Power Renewables,5 MW,NI,Derry,,,
+14167729,Culliagh Wind Farm,wind,SSE Renewables,11.9 MW,Ireland,Donegal,CUILLAGH GENERATOR UNIT,110.0,0.97675
+15016690,Meentycat Wind Farm,wind,SSE Renewables,88.5 MW,Ireland,Donegal,MEENTYCAT GENERATOR UNIT,110.0,0.9748333333333333
+15016254,Cark Wind Farm,wind,,15 MW,Ireland,Donegal,CARK WIND FARM,110.0,0.97675
+15016715,Lenalea Wind Farm,wind,SSE Renewables,30 MW,Ireland,Donegal,LENALEA WINDFARM,110.0,0.9774166666666666
+11198793,Curryfree,wind,ESB Generation and Wholesale Markets,15 MW,NI,Derry,CURRYFREE WIND FARM,110.0,0.9849999999999999
+19826072,Clondermot Wind Farm,wind,Energia,2.3 MW,NI,Derry,,,
+15061400,Three Trees Wind Farm,wind,,4.6 MW,Ireland,Donegal,,,
+15061399,Glackmore Wind Farm,wind,,2.3 MW,Ireland,Donegal,,,
+15061401,Enros Wind Farm,wind,,2.3 MW,Ireland,Donegal,,,
+15061649,Sorne Hill Wind Farm,wind,,38 MW,Ireland,Donegal,SORNE HILL GENERATOR UNIT,110.0,0.97675
+15061651,Meenkeeragh Wind Farm,wind,,4 MW,Ireland,Donegal,,,
+14290863,Flughland Wind Farm,wind,Bord Gáis Energy,9.2 MW,Ireland,Donegal,,,
+15061650,Corvin Wind Farm,wind,,yes,Ireland,Donegal,,,
+15061749,Meenaward Wind Farm,wind,,6.9 MW,Ireland,Donegal,,,
+15061772,Lurganboy Wind Farm,wind,,5.4 MW,Ireland,Donegal,,,
+15061748,Beam Hill Wind Farm,wind,Greencoat Renewables,14 MW,Ireland,Donegal,BEAM HILL WIND FARM,110.0,0.97675
+15061747,Drumlough Hill Wind Farm,wind,Energia,15 MW,Ireland,Donegal,,,
+14290868,Crockahenny Wind Farm,wind,ESB Generation and Wholesale Markets,5 MW,Ireland,Donegal,,,
+386298866,Lisahally Power Station,waste,Evermore Renewable Energy,15.8 MW,NI,Derry,LISAHALLY BIOMASS GENERATOR,110.0,0.9844166666666668
+150518003,Coolkeeragh Power Station,gas/oil,Coolkeeragh ESB Limited,400 MW,NI,Derry,DUNBEG WIND FARM,110.0,0.9834166666666668
+1228587815,Dunbeg Wind Farm,wind,,yes,NI,Derry,,,
+15018399,Windyhill Road (Dunbeg) Wind Farm,wind,Gaelectric Developments/ CGN Europe Energy,42 MW,NI,Derry,,,
+531817720,Weltec Biopower,biomass/biogas,Lacpatrick Ballyrashane Energy,yes,NI,Derry,HILLTOWN SOLAR FARM,110.0,1.0067916666666668
+1128026531,Hilltown Solar Farm,solar,Neoen,18 MW,Ireland,Meath,,,
+1453285504,Lunderstown Green Energy Grass to Gas,gas/oil,Lunderstown Green Energy / Carbon AMS,yes,Ireland,Meath,,,
+445423151,Meath Waste-to-Energy,waste,Indaver,17 MW,Ireland,Meath,INDAVER - MEATH WASTE - GENERATOR,110.0,1.0066666666666668
+1352118037,Kilsallaghan Solar Farm,solar,Statkraft,30 MW,Ireland,Dublin,MULAVILLY BATTERY,110.0,0.9971666666666668
+1001561831,Mullavilly Battery Storage,battery,Mullavilly Energy Limited (Low Carbon Storage Ireland Ltd),50 MW,NI,Armagh,BALLINDERRY ROAD PV SOLAR FARM,110.0,0.9978333333333332
+529791425,Ballinderry Solar Farm,solar,Lightsource BP,20.5 MW,NI,Antrim,,,
+471343768,Knockmore Hill Combined Heat and Power,gas/oil,ContourGlobal,15 MW,NI,Antrim,CASTLEREAGH BESS,110.0,0.9987500000000001
+1132369947,Castlereagh Battery Storage,battery,Energia,50 MW,NI,Down,,,
+621575697,Ballyboley Solar (Carrowdore),solar,Island Green Power,6 MW,NI,Down,,,
+9969128,Laurelhill,solar,BNRG Northern Power,8.5 MW,NI,Down,MAGHABERRY ROAD PV SOLAR FARM,110.0,0.9978333333333332
+681706875,Maghaberry Solar Farm,solar,,25.7 MW,NI,Antrim,,,
+616338652,Knockcairn Road Solar Farm,solar,,6.5 MW,NI,Antrim,LOUGH ROAD PV SOLAR FARM,110.0,0.9978333333333332
+725697664,Lough Road Solar Farm,solar,,4.8 MW,NI,Antrim,,,
+725697663,Hillside Solar Farm,solar,,25.2 MW,NI,Antrim,,,
+681692998,Crookedstone Road,solar,Lightsource BP,4.8 MW,NI,Antrim,,,
+9459449,Millar Farm Solar,solar,Lightsource BP,6 MW,NI,Antrim,,,
+681697542,Moira Road,solar,,6.5 MW,NI,Antrim,,,
+1492076354,Assured Energy,,Assured Energy LLP,500 kW,NI,Armagh,,,
+19822648,Glenbuck Wind Farm,wind,Energia,9.2 MW,NI,Antrim,LONG MOUNTAIN WIND FARM,110.0,0.9795416666666669
+19822647,Long Mountain Wind Farm,wind,Energia,27.6 MW,NI,Antrim,,,
+681695128,Belfast Road Solar Farm,solar,Lightsource BP,10 MW,NI,Antrim,,,
+800762322,Gibson Farm,solar,Lightsource BP,6.4 MW,NI,Antrim,CARN HILL WIND FARM,110.0,0.9963333333333332
+1274928964,Carn Hill Wind Farm,wind,,yes,NI,Antrim,KILROOT - GT1,275.0,0.9939166666666667
+39951424,Kilroot Power Station,gas/oil,EP UK Investments,656 MW,NI,Antrim,KILROOT - GT1,275.0,0.9939166666666667
+1274934626,Wolf Bog / Elliot's Hill Windfarms,wind,ScottishPower Renewables,yes,NI,Antrim,,,
+616339818,Wind Farm,wind,,yes,NI,Antrim,KELLS BESS,110.0,0.9932083333333334
+1105530307,Kells BESS,battery,ABO Wind,50 MW,NI,Antrim,,,
+681690951,South Antrim Phase 11,solar,,6.5 MW,NI,Antrim,CORBY KNOWE WINDFARM,110.0,0.9935416666666668
+9303746,Corby Knowe Wind Farm,wind,,5 MW,NI,Antrim,ELGINNY HILL WIND FARM,110.0,0.9938750000000002
+1274696352,Elginny / Broughshane Wind Farm,wind,,yes,NI,Antrim,GRUIG WIND FARM,110.0,0.9834166666666668
+9285446,Gruig Wind Farm,wind,,25 MW,NI,Antrim,,,
+718916340,Ballygarvey Road,solar,Elgin Energy EsCo,9 MW,NI,Antrim,ALTAVEEDAN WIND FARM,110.0,0.9795416666666669
+12864419,Altaveedan Wind Farm,wind,NTR PLC,17.9 MW,NI,Antrim,ALTAVEEDAN WIND FARM,110.0,0.9795416666666669
+1276579594,Altaveedan Wind Farm,wind,,yes,NI,Antrim,,,
+12864417,Corkey Wind Farm,wind,B9 Energy Services Ltd/ ScottishPower Renewables,5 MW,NI,Antrim,RATHSHERRY WIND FARM,110.0,0.9938750000000002
+10102897,Rathsherry Wind Farm,wind,Energia,21.15 MW,NI,Antrim,BALLYLUMFORD GENERATOR UNIT B10,110.0,0.9900000000000001
+39681973,Ballylumford Power Station,gas/oil,EP UK Investments,1246 MW,NI,Antrim,BALLYKEEL WINDFARM,110.0,0.9923333333333333
+616340215,Ballykeel Wind Farm,wind,,16.1 MW,NI,Antrim,COOLKEERAGH,110.0,0.9844166666666668
