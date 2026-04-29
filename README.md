@@ -34,7 +34,7 @@ TLAF Final Project/
 ├── raw_data/                   # Original source files and raw inputs
 ├── output/                     # Generated maps, plots, SHAP visuals, and clustering outputs
 │
-├── main.ipynb                  # Main notebook for analysis, clustering, and visual outputs
-├── overpass_scraper.ipynb      # Notebook for scraping or collecting geospatial/infrastructure data
+├── main_part_1.ipynb                  # Main notebook for analysis, clustering, and visual outputs
+├── main_part_2.ipynb                  # Updated notebook for analysis, clustering, and visual outputs
 │
 └── README.md                   # Project documentation
